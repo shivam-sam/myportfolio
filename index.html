@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam | Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Shivam</div>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+    <ul id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <h1>Hi, I'm Shivam 👋</h1>
+    <p>Software Engineer | Fitness Enthusiast | Creator</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a software engineer passionate about building scalable backend systems and intuitive user experiences. I love exploring new technologies, contributing to open-source, and creating meaningful projects that make a difference.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skillset</h2>
+
+    <div class="skills-grid">
+      <div class="skills-category">
+        <h3>Languages & Frameworks</h3>
+        <ul>
+          <li>Python, JavaScript (ES6+)</li>
+          <li>Django, Flask, FastApi</li>
+          <li>HTML5, CSS3, Node.js, Express</li>
+        </ul>
+      </div>
+
+      <div class="skills-category">
+        <h3>Databases</h3>
+        <ul>
+          <li>PostgresQL, MySQL</li>
+          <li>DynamoDB, Redis, MongoDB</li>
+          <li>Sequelize ORM, SQLAlchemy</li>
+        </ul>
+      </div>
+
+      <div class="skills-category">
+        <h3>Tools & Platforms</h3>
+        <ul>
+          <li>Git, GitHub</li>
+          <li>Postman, Docker, Kubernetes</li>
+          <li>Linux, AWS, GCP, Terraform</li>
+        </ul>
+      </div>
+
+      <div class="skills-category">
+        <h3>AI Tools</h3>
+        <ul>
+          <li>LLM Models, RAG, LangChain</li>
+          <li>LangGraph, Agents & Chatbots</li>
+          <li>Vector DB, Ollama</li>
+        </ul>
+      </div>
+    </div>
+
+    <a href="assets/resume/Shivam_Resume.pdf" class="download-btn" download>Download Resume</a>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="project">
+      <a href="https://github.com/yourusername/project1" class="project-tile">Project 1</a>
+      <div class="project-info">
+        <h3>Smart Expense Tracker</h3>
+        <p>A simple web app to track daily expenses and visualize spending patterns using interactive charts.</p>
+        <p class="tech-stack">Tech Stack: HTML, CSS, JavaScript, Chart.js</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <a href="https://github.com/yourusername/project2" class="project-tile">Project 2</a>
+      <div class="project-info">
+        <h3>TaskFlow</h3>
+        <p>A lightweight task management tool with local storage support and dark mode.</p>
+        <p class="tech-stack">Tech Stack: HTML, CSS, JS (LocalStorage API)</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <a href="https://github.com/yourusername/project3" class="project-tile">Project 3</a>
+      <div class="project-info">
+        <h3>WeatherNow</h3>
+        <p>A responsive weather dashboard that fetches real-time weather data from OpenWeatherMap API.</p>
+        <p class="tech-stack">Tech Stack: HTML, CSS, JS, REST API</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>Let's Connect 👇</p>
+    <div>
+      <a href="https://www.linkedin.com/in/shivam-singhal-65ab69119/" target="_blank">LinkedIn</a>
+      <a href="https://www.instagram.com/_shivam.sam_?igsh=MWg5czJkOTE1ejJn" target="_blank">Instagram</a>
+      <a href="mailto:shivam17sam@example.com">Email</a>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
